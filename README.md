@@ -23,7 +23,7 @@ nhom7/
 ├── data/
 │   └── .gitkeep
 ├── notebooks/
-│   └── (sẽ bổ sung notebook hoàn chỉnh)
+│   └── Hotel_Booking_Analysis.ipynb
 ├── src/
 │   └── analysis.py
 ├── reports/
@@ -78,7 +78,7 @@ Các con số dưới đây được tính trực tiếp trên tệp CSV đầu 
 ## 8. Tiến độ
 - [x] Tạo khung repository và hướng dẫn chạy.
 - [x] Thêm script phân tích thử và biểu đồ.
-- [ ] Hoàn thiện notebook có giải thích từng bước.
+- [x] Thêm notebook thử nghiệm: `notebooks/Hotel_Booking_Analysis.ipynb`.
 - [ ] Hoàn thiện báo cáo 5–8 trang và slide.
 - [ ] Bổ sung tên thành viên, nhật ký đóng góp và kết luận cuối cùng.
 
